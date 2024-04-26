@@ -3,5 +3,5 @@
 ## users
 
 | column name | data type |
-|-|
+|-|-|
 |id|
