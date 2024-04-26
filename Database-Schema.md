@@ -2,6 +2,6 @@
 
 ## users
 
-| column name | data type |
+| column name | data type | details |
 |-|-|
 |id|
