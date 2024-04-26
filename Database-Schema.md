@@ -4,7 +4,7 @@
 
 | column name | data type | details |
 |-|-|-|
-| id |  int |
+| id |  int | not null, primary key     |
 | username | string
 | password | string
 | email | string
@@ -12,7 +12,7 @@
 ## stats
 | column name | data type | details |
 |-|-|-|
-  | id | int |
+  | id | int | not null, primary key     |
  | userid | int |
   | health | int |
   | exp | int |
@@ -23,7 +23,7 @@
 ## habits
 | column name | data type | details |
 |-|-|-|
- | id | int |
+ | id | int | not null, primary key     |
  | title | string |
   | notes | string |
   | resetdate | date |
@@ -35,7 +35,7 @@
 ## dailies
 | column name | data type | details |
 |-|-|-|
- | id | int |
+ | id | int | not null, primary key     |
  | title | string |
   | notes | string |
   | resetdate | date |
@@ -47,7 +47,7 @@
 ## todos
 | column name | data type | details |
 |-|-|-|
- | id | int |
+ | id | int | not null, primary key     |
  | title | string |
   | notes | string |
   | resetdate | date |
