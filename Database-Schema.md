@@ -8,3 +8,14 @@
 | username | string
 | password | string
 | email | string
+
+## stats
+| column name | data type | details |
+|-|-|-|
+  | id | int |
+ | userid | int |
+  | health | int |
+  | exp | int |
+  | level | int |
+  | next_level_exp | int|
+  | gold | float |
