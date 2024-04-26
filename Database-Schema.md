@@ -4,7 +4,7 @@
 
 | column name | data type | details |
 |-|-|-|
-|id|  
+| id |  int |
 | username | string
 | password | string
 | email | string
