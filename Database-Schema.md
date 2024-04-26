@@ -19,3 +19,15 @@
   | level | int |
   | next_level_exp | int|
   | gold | float |
+
+## habits
+| column name | data type | details |
+|-|-|-|
+ | id | int |
+ | title | string |
+  | notes | string |
+  | resetdate | date |
+  | count | int |
+  | difficulty | int |
+  | negative | bool |
+  | positive | bool |
