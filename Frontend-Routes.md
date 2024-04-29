@@ -18,3 +18,10 @@
 * `GET '/signup'`
 * `POST '/signup'`
 
+# `'/:id'`
+## User main page
+### this is the user main page
+the top of the page will have a navigation bar.
+Below the navigation bar will be the users information (ie: pic, level, health...)
+Below the user information bar with display the users daily, tasks, and To Do's
+
