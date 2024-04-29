@@ -7,7 +7,14 @@
 
 
 # `'/login'`
-## login page
-### this page displays a login form
+## Login page
+### This page displays a login form
 * `GET '/login'`
 * `POST '/login'`
+
+# `'/signup'`
+## Signup page
+### This page displays a signup form
+* `GET '/signup'`
+* `POST '/signup'`
+
