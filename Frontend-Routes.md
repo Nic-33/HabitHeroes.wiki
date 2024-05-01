@@ -27,17 +27,17 @@ Below the user information bar with display the users daily, tasks, and To Do's
 The user will be able to check off completed tasks or delete created tasks and To Do's
 The user will be able to increase and/or decrease the amount of times that they have done habit's.
 
-* `GET '/:id/todo'`
-* `POST '/:id/todo'`
-* `DELETE '/:id/todo'`
-* `PUT '/:id/todo'`
+* `GET /users/int:user_id/todos'`
+* `POST '/users/int:user_id/todos'`
+* `DELETE '/users/int:user_id/todos/int:todo_id'`
+* `PUT '/users/int:user_id/todos/int:todo_id'`
 
-* `GET '/:id/task'`
-* `POST '/:id/task'`
-* `DELETE '/:id/task'`
-* `PUT '/:id/task'`
+* `GET '/habits'`
+* `POST '/habits'`
+* `DELETE '/habits/:id'`
+* `PUT '/habits/:id'`
  
-* `GET '/:id/daily'`
-* `POST '/:id/daily'`
-* `DELETE '/:id/daily'`
-* `PUT '/:id/daily'`
+* `GET '/dailies'`
+* `POST '/dailies'`
+* `DELETE '/dailies/int:id'`
+* `PUT '/dailies/int:id'`
