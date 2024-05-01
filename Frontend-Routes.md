@@ -30,10 +30,10 @@ The user will be able to increase and/or decrease the amount of times that they 
 * `GET '/users/int:id'`
 * `PUT '/users/int:id'`
 
-* `GET '/users/int:user_id/todos'`
-* `POST '/users/int:user_id/todos'`
-* `DELETE '/users/int:user_id/todos/int:todo_id'`
-* `PUT '/users/int:user_id/todos/int:todo_id'`
+* `GET '/todos'`
+* `POST '/todos'`
+* `DELETE '/todos/int:todo_id'`
+* `PUT '/todos/int:todo_id'`
 
 * `GET '/habits'`
 * `POST '/habits'`
