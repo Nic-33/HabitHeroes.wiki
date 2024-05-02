@@ -1,5 +1,5 @@
 # MVP List
-<site Name>, a hibitica clone, is a website for user to help the create or break habits as well as to remind them of tasks that they need to complete. the way that is accomplished is by adding some rpg elements to tasks giving instant gratification for completing tasks.
+HabitHeroes , a hibitica clone, is a website for user to help the create or break habits as well as to remind them of tasks that they need to complete. the way that is accomplished is by adding some rpg elements to tasks giving instant gratification for completing tasks.
 
 ## 1.  New account creation, log in, log out, and guest/demo login
 * Users can sign up, log in, and log out.
