@@ -19,7 +19,7 @@
 | column name | data type | details |
 |-|-|-|
 | id | int | not null, primary key     |
-| user_id | int | foreign key to users.id, not null |
+| user_id | int |  not null |
 | title | string | not null |
 | description | string | not null |
 | difficulty | int | not null |
@@ -31,7 +31,7 @@
 | column name | data type | details |
 |-|-|-|
 | id | int | not null, primary key     |
-| user_id | int | foreign key to users.id |
+| user_id | int | not null |
 | title | string | not null |
 | description | string | not null |
 | difficulty | int | not null |
@@ -47,7 +47,7 @@
 | column name | data type | details |
 |-|-|-|
 | id | int | not null, primary key     |
-| user_id | int | foreign key to users.id, not null |
+| user_id | int |  not null |
 | title | string | not null |
 | description | string | not null |
 | difficulty | int | not null |
