@@ -5,13 +5,13 @@
 | column name | data type | details |
 |-|-|-|
 | id |  int | not null, primary key     |
-| username | string| |
-| email | string| |
-| hashed_password | string| |
-| first_name | string| |
-| last_name | string| |
-| last_login | date| |
-| avatar_url | string| |
+| username | string|not null, unique |
+| email | string|not null, unique |
+| hashed_password | string|not null |
+| first_name | string|not null |
+| last_name | string|not null |
+| last_login | date|not null |
+| avatar_url | string|not null |
 | about | string| |
 
 ## todos
