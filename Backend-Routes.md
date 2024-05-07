@@ -468,7 +468,7 @@ Updates and returns an existing To-do.
 -   Require proper authorization: To-do must belong to the current user
 -   Request
 
-    -   Method: `PUT`
+    -   Method: `POST`
     -   URL: `/api/todos/int:todo_id`
     -   Headers:
         -   Content-Type: application/json
@@ -496,6 +496,33 @@ Updates and returns an existing To-do.
             "user_id": 123
         }
         ```
+### Complete a To-do
+
+Completes an existing To-do.
+
+-   Require Authentication: true
+-   Require proper authorization: To-do must belong to the current user
+-   Request
+
+    -   Method: `POST`
+    -   URL: `/api/todos/int:todo_id/complete`
+    -   Body: none
+
+-   Successful Response
+
+    -   Status Code: 200
+    -   Headers:
+        -   Content-Type: application/json
+    -   Body:
+
+        ```json
+        {
+            "id": 3,
+            "title": "Finish project",
+            "description": "Complete the final report and review code",
+            "user_id": 123"
+        }
+        ```
 
 ### DELETE a To-do
 
@@ -505,8 +532,8 @@ Deletes an existing To-do.
 -   Require proper authorization: To-do must belong to the current user
 -   Request
 
-    -   Method: `DELETE`
-    -   URL: `/api/todos/int:todo_id`
+    -   Method: `POST`
+    -   URL: `/api/todos/int:todo_id/delete`
     -   Body: none
 
 -   Successful Response
